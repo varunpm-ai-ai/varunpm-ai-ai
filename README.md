@@ -43,10 +43,10 @@
 <a href="https://dev.to/varun_pm_f02ea237ebb68c5" target="blank">
 <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" height="30" width="30" />
 </a>
-<a href="https://twitter.com/varunpm153833" target="blank">
+<a href="https://x.com/VarunPm153833" target="blank">
 <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" height="30" width="30" />
 </a>
-<a href="https://linkedin.com/in/varun-p-m-22392035a/" target="blank">
+<a href="https://www.linkedin.com/in/varun-p-m/" target="blank">
 <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" height="30" width="30" />
 </a>
 <a href="https://www.leetcode.com/varun_p_m/" target="blank">
