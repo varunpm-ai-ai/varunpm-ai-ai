@@ -1,33 +1,107 @@
 <h1 align="center">Hi 👋, I'm Varun P M</h1>
-<h3 align="center">A passionate Full Stack developer from Bengalore</h3>
+<h3 align="center">🚀 Full Stack Developer | AI/ML Enthusiast | Building Scalable Systems</h3>
 
-- 🔭 I’m currently working on [AI API Generator](https://github.com/varunpm-ai-ai/AI-AUTO-API-GENERATOR)
-
-- 🌱 I’m currently learning **Docker, Kubernates and CI CD**
-
-- 👯 I’m looking to collaborate on [Inflation Prediction model](https://github.com/varunpm-ai-ai/GRU-RNN_InflationModel)
-
-- 🤝 I’m looking for help with [Dejavu](https://github.com/varunpm-ai-ai/dejavu)
-
-- 👨‍💻 All of my projects are available at [https://project-3-d-developer-portfolio-orpin.vercel.app/](https://project-3-d-developer-portfolio-orpin.vercel.app/)
-
-- 📝 I regularly write articles on [https://medium.com/@varunpm132109](https://medium.com/@varunpm132109)
-
-- 💬 Ask me about **React, nodejs**
-
-- 📫 How to reach me **varunpm132109@gmail.com**
-
-- 📄 Know about my experiences [https://github.com/varunpm-ai-ai/Resume](https://github.com/varunpm-ai-ai/Resume)
-
-- ⚡ Fun fact **Creative coder**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/varun_pm_f02ea237ebb68c5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="varun_pm_f02ea237ebb68c5" height="30" width="40" /></a>
-<a href="https://twitter.com/varunpm153833" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="varunpm153833" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/varun-p-m-22392035a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="varun-p-m-22392035a/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/varun_p_m/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="varun_p_m/" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+Developer;AI%2FML+Builder;Microservices+Architect;Always+Learning+New+Tech&center=true&width=500&height=45">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
+
+### 🧠 About Me
+- 🔭 Currently building **AI-powered systems & scalable backend architectures**
+- 🌱 Learning **Docker, Kubernetes, CI/CD, and MLOps**
+- 👯 Open to collaborating on **AI & Deep Learning projects**
+- 💬 Ask me about **React, Node.js, System Design**
+- ⚡ Fun fact: *I turn complex ideas into working products*
+
+---
+
+### 🚀 Featured Projects
+
+- 🔥 **AI API Generator**  
+  → https://github.com/varunpm-ai-ai/AI-AUTO-API-GENERATOR  
+
+- 📊 **Inflation Prediction Model (GRU/RNN)**  
+  → https://github.com/varunpm-ai-ai/GRU-RNN_InflationModel  
+
+- 🧠 **Dejavu (AI Recall System)**  
+  → https://github.com/varunpm-ai-ai/dejavu  
+
+---
+
+### 🌐 Portfolio & Content
+
+- 👨‍💻 Portfolio → https://project-3-d-developer-portfolio-orpin.vercel.app/  
+- 📝 Blogs → https://medium.com/@varunpm132109  
+- 📄 Resume → https://github.com/varunpm-ai-ai/Resume  
+
+---
+
+### 📫 Connect With Me
+
+<p align="left">
+<a href="https://dev.to/varun_pm_f02ea237ebb68c5" target="blank">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" height="30" width="30" />
+</a>
+<a href="https://twitter.com/varunpm153833" target="blank">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" height="30" width="30" />
+</a>
+<a href="https://linkedin.com/in/varun-p-m-22392035a/" target="blank">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" height="30" width="30" />
+</a>
+<a href="https://www.leetcode.com/varun_p_m/" target="blank">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/leetcode.svg" height="30" width="30" />
+</a>
+</p>
+
+---
+
+### 🛠️ Tech Stack
+
+#### 🚀 Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript)
+
+#### ⚙️ Frameworks & Libraries
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
+![Node JS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
+
+#### ☁️ DevOps & Cloud
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+
+#### 🗄️ Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![Redis](https://img.shields.io/badge/Redis-D9281A?style=for-the-badge&logo=redis)
+
+#### 🤖 AI / ML
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
+![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikit-learn)
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=varunpm-ai-ai&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=varunpm-ai-ai&theme=tokyonight" />
+</p>
+
+---
+
+### 🧩 Current Focus
+
+- ⚡ Building **production-grade microservices**
+- 🤖 Developing **AI SaaS products**
+- ☁️ Scaling systems using **Kubernetes + Cloud**
+
+---
